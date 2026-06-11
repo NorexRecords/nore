@@ -1,0 +1,6 @@
+{
+  "name": "Norex Records",
+  "description": "A clean, white, and glassmorphic website for Norex Records, featuring artists, releases, an interactive audio synthesizer player, and demo submissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
